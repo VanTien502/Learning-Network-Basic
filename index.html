@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Học mạng 26 tuần</title>
+<meta name="claude:search" content="Khóa tự học tiếng Việt về mạng doanh nghiệp, trung tâm dữ liệu, Wi-Fi, vệ tinh và an ninh mạng, chia thành 26 tuần và 78 buổi. Người học đọc bài từng buổi, làm bài thực hành cuối buổi, đánh dấu tiêu chí đạt và làm bài tổng kết có chấm điểm cuối mỗi tuần. Tiến độ hiện trên hình tủ rack, mỗi buổi xong là một cổng được cắm cáp vàng. Tải về máy vẫn dùng được, tiến độ tự lưu vào một tệp. Còn gọi là giáo trình, LMS, CCNA, Security+.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;1,400&family=Barlow+Semi+Condensed:wght@600;700&display=swap">
+<style>
+/* Màu lấy từ vỏ sợi quang: xanh ngọc OM4 làm nền chính, vàng OS2 cho cáp đã cắm và nút chính, đen của tủ rack */
+:root{color-scheme:light dark;--nen:light-dark(#fff,#0d1514);--chu:light-dark(#10201f,#e4eeec);--mo:light-dark(#47605d,#9fb6b2);--ngoc:light-dark(#19b5ac,#0a4a47);--tn:light-dark(#04211f,#eafaf8);--nhat:light-dark(#def4f1,#11302d);--vang:#ffd21f;--tu:light-dark(#191e1f,#050909);--mat:light-dark(#2b3335,#182122);--net:light-dark(#bfd3d0,#294440);--ma:light-dark(#f0f5f4,#13211f);--lk:light-dark(#006d66,#63dcd2);--sai:light-dark(#b3261e,#ff9d93)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:68px}
+body{margin:0;background:var(--nen);color:var(--chu);font:17px/1.6 Barlow,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.nhan,.u,.nhom,button,.nut{font-family:"Barlow Semi Condensed","Arial Narrow",Barlow,sans-serif}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 14px;text-wrap:balance}h2{font-size:clamp(25px,3.2vw,33px);line-height:1.15;margin:0 0 10px;text-wrap:balance}h3{font-size:21px;line-height:1.25;margin:0 0 8px}h4{font-size:18px;margin:22px 0 6px}
+p,ul,ol{margin:0 0 14px;max-width:72ch}li{margin-bottom:5px}ul,ol{padding-left:24px}a{color:var(--lk);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--vang);outline-offset:2px;box-shadow:0 0 0 2px var(--tu)}[tabindex="-1"]:focus{outline:0;box-shadow:none}
+.bang{padding:clamp(28px,4vw,56px) max(5vw,16px)}.trong{max-width:1180px;margin-inline:auto}.ngoc{background:var(--ngoc);color:var(--tn)}.ngoc a:not(.nut,.u){color:inherit}
+button,.nut{min-height:44px;padding:9px 18px;border:0;border-radius:4px;background:var(--vang);color:#17191a;font-weight:700;font-size:17px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}button.phu{background:none;color:inherit;border:2px solid currentColor}
+select,input[type=search],input[type=url],textarea{font:16px/1.4 Barlow,sans-serif;min-height:44px;padding:8px 10px;border:1.5px solid var(--mo);border-radius:4px;background:var(--nen);color:var(--chu);width:100%}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;margin:1px 0 0;accent-color:var(--lk);flex:none}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid var(--net)}th{border-bottom:2px solid var(--chu);font-weight:600}.scroll{overflow-x:auto;margin:0 0 18px}
+code{font:.88em/1.5 ui-monospace,Consolas,Menlo,monospace;overflow-wrap:anywhere;background:var(--ma);padding:1px 4px;border-radius:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--net)}.stack td{display:flow-root;border:0;padding:3px 0 3px 8em}.stack td::before{content:attr(data-l);float:left;width:7.4em;margin-left:-8em;color:var(--mo);font-size:14px}.stack td:first-child{padding-left:0;font-weight:600}.stack td:first-child::before{display:none}}
+</style>
+</head>
+<body>
+<style>
+.dau{position:sticky;top:0;z-index:5;background:var(--tu);color:#f1f6f5;display:flex;align-items:center;gap:4px 18px;padding:0 max(5vw,16px);min-height:52px;overflow-x:auto}
+.dau a{color:inherit;text-decoration:none;padding:13px 0;white-space:nowrap;font-weight:600;font-size:16px}.dau a[aria-current]{box-shadow:inset 0 -4px var(--vang)}.dau>*{flex:none}.dau .dem{margin-left:auto;font-weight:400;font-size:15px;color:#d5e0de}
+.nhac{background:var(--vang);color:#17191a;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px max(5vw,16px)}.nhac button{background:#17191a;color:#fff}
+@media(max-width:560px){.dau{gap:14px}.dau a{font-size:15px}.dau i{display:none}}.dau i{font-style:normal}
+</style>
+<header class="dau"><a href="#trang-chu" data-v="trang-chu">Học mạng<i> 26 tuần</i></a><a href="#chuong-trinh" data-v="chuong-trinh">Chương trình</a><a href="#tham-khao" data-v="tham-khao">Tham khảo</a><a href="#tim-bai" data-v="tim-bai">Tìm</a><a class="dem" href="#tien-do"><i>Xong </i><b id="tong" style="font-weight:400">0/104</b></a></header>
+<div class="nhac" id="nhac" role="status" hidden><span id="nhac-chu"></span><button type="button" data-tep="noi">Nối lại tệp</button></div>
+
+<main id="v-trang-chu">
+<style>
+.mo{display:grid;gap:32px 56px;align-items:start}@media(min-width:680px){.mo{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}.mo>div:first-child{position:sticky;top:92px}}
+.mo p{font-size:19px;line-height:1.5}.tiep{border-top:3px solid currentColor;padding-top:14px;margin-top:26px}.tiep b{display:block;font:700 25px/1.2 "Barlow Semi Condensed",sans-serif;margin:2px 0 4px}.tiep p{font-size:17px}
+/* Tủ rack: mỗi tuần một thiết bị 1U, bốn cổng là ba buổi và bài tổng kết */
+.rack{position:relative;background:var(--tu);padding:12px 30px 12px 12px;border-radius:5px;color:#e7eeed;box-shadow:inset 0 0 0 2px #0006}
+.rack::after{content:"";position:absolute;right:9px;top:0;width:9px;height:var(--cao,0%);background:repeating-linear-gradient(90deg,var(--vang) 0 2px,#d9a900 2px 3px);border-radius:0 0 4px 4px}
+.nhom{font-weight:600;font-size:15px;color:#a9bbb8;padding:7px 4px 4px}
+.u{display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;min-height:30px;background:var(--mat);margin-bottom:2px;color:#f1f6f5;text-decoration:none;font-weight:600;font-size:16px;border-radius:2px}
+.u b{text-align:center;color:#a9bbb8}.u span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.u:hover,.u[aria-current]{background:#46565a}.u.nay{background:#f1f6f5;color:#17191a}.u.nay b{color:#47605d}
+.cong{display:flex;gap:6px;padding:0 10px 0 8px}.p{position:relative;width:17px;height:14px;background:#000;border-radius:1px;box-shadow:inset 0 0 0 1.5px #7f9390}.p::before{content:"";position:absolute;left:5px;top:-3px;width:7px;height:4px;background:#000;box-shadow:inset 0 1.5px #7f9390}
+.p:last-child{width:25px}.p.on{background:var(--vang);box-shadow:none}.p.on::before{background:var(--vang);box-shadow:none}
+.p.on::after{content:"";position:absolute;left:50%;top:11px;width:calc(var(--k)*23px + 32px);height:8px;border:solid #ffd21f;border-width:0 0 3px 3px;border-bottom-left-radius:7px;z-index:1}
+@media(min-width:680px) and (max-width:1000px){.mo{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px}.rack{padding-left:8px}#rack .u{font-size:15px}#rack .cong{gap:5px;padding-left:4px}}
+@media(max-width:679px){.u{min-height:44px}.nhom{font-size:16px}}
+</style>
+<section class="bang ngoc"><div class="trong mo">
+<div><h1 tabindex="-1">Học mạng và an ninh mạng trong 26 tuần</h1>
+<p>78 buổi, buổi nào cũng kết thúc bằng một bài thực hành. Cuối tuần có bài tổng kết. Bạn thiết kế mạng cho một văn phòng 300 người, một trung tâm dữ liệu vừa, một tập đoàn, rồi bảo vệ cả ba.</p>
+<div class="tiep"><span id="tiep-nhan">Buổi tiếp theo</span><b id="tiep-ten">Đang tải bài học</b><p id="tiep-ngay"></p><a class="nut" id="tiep-nut" href="#tuan-1-buoi-1">Vào buổi học</a></div></div>
+<div><nav class="rack" id="rack" aria-label="26 tuần học"></nav><p style="font-size:16px;margin:12px 0 0">Mỗi hàng là một tuần: ba cổng cho ba buổi, cổng rộng cho bài tổng kết. Đạt đủ tiêu chí thì cổng được cắm cáp.</p></div>
+</div></section>
+
+<style>.nhip{display:grid;gap:14px 10px;margin:22px 0 0}@media(min-width:680px){.nhip{grid-template-columns:2fr 2fr 2fr 1.5fr}}.nhip div{background:var(--nhat);padding:14px 16px 16px}.nhip div:last-child{background:var(--tu);color:#f1f6f5}.nhip label{display:block;font-size:15px;margin-bottom:4px}.nhip p{font-size:16px;margin-bottom:12px}</style>
+<section class="bang"><div class="trong"><h2>Mỗi tuần 7 giờ, chia bốn lần học</h2>
+<p>Chọn ngày hợp với bạn, lịch của cả khóa sẽ đổi theo. Khóa học chạy liên tục từ 28/12/2026 đến 27/06/2027, kể cả Tết. Nếu trễ, học bù từ 28/06 đến 11/07.</p>
+<div class="nhip">
+<div><h3>Buổi 1, 2 giờ</h3><p>Khoảng 45 phút đọc bài, 75 phút thực hành.</p><label for="ngay0">Học vào</label><select id="ngay0"></select></div>
+<div><h3>Buổi 2, 2 giờ</h3><p>Nối tiếp lab của buổi 1.</p><label for="ngay1">Học vào</label><select id="ngay1"></select></div>
+<div><h3>Buổi 3, 2 giờ</h3><p>Phần khó nhất hoặc phần thiết kế.</p><label for="ngay2">Học vào</label><select id="ngay2"></select></div>
+<div><h3>Tổng kết, 1 giờ</h3><p>Năm câu hỏi và một sản phẩm nộp.</p><label for="ngay3">Làm vào</label><select id="ngay3"></select></div>
+</div></div></section>
+
+<style>.td{border-top:3px solid var(--chu);padding-top:26px}.td #td-trang{font-size:19px;font-weight:600}</style>
+<section class="bang" style="padding-top:0"><div class="trong td" id="tien-do"><h2>Tiến độ của bạn</h2>
+<p id="td-trang">Tiến độ được lưu trong trình duyệt này.</p><p id="td-y"></p>
+<div class="hang"><button type="button" data-tep="moi" id="tep-moi" hidden>Tạo tệp tiến độ</button><button type="button" data-tep="noi" id="tep-noi" hidden>Nối lại tệp</button><button type="button" class="phu" data-tep="cu" id="tep-cu" hidden>Dùng tệp đã có</button><button type="button" class="phu" data-tep="xuat" id="tep-xuat" hidden>Tải bản sao lưu</button><button type="button" class="phu" data-tep="nap" id="tep-nap">Nạp từ bản sao lưu</button><button type="button" class="phu" data-tep="bo" id="tep-bo" hidden>Ngừng ghi vào tệp</button></div>
+<input type="file" id="chon-tep" accept=".json,application/json" hidden aria-label="Chọn tệp tiến độ"><p id="td-bao" aria-live="polite" style="min-height:1.6em"></p></div></section>
+</main>
+
+<main id="v-chuong-trinh" hidden>
+<style>.phan{border-top:3px solid var(--chu);padding-top:18px;margin-top:44px}.phan table b{font-weight:600}.phan td:first-child{white-space:nowrap}.phan td{font-size:17px}@media(min-width:641px){.phan td:nth-child(1){width:9.5em}.phan td:nth-child(3){width:38%}}</style>
+<section class="bang"><div class="trong"><h1 tabindex="-1">Chương trình theo tuần</h1><p>Bốn phần đi theo đúng thứ tự lời khuyên: văn phòng, trung tâm dữ liệu, không dây, rồi an ninh mạng. Mỗi tuần để lại một sản phẩm, và các sản phẩm ghép thành ba bản thiết kế.</p><div id="ds"></div></div></section>
+</main>
+
+<main id="v-tuan" hidden>
+<style>
+.tuan{display:grid}@media(min-width:1060px){.tuan{grid-template-columns:330px minmax(0,1fr)}.ben{display:block!important}}
+.ben{display:none;background:var(--tu)}.ben .rack{position:sticky;top:52px;max-height:calc(100vh - 52px);overflow-y:auto;border-radius:0;box-shadow:none}.ben .rack{padding-right:12px}.ben .cong{gap:4px;padding:0 6px}.ben .p{width:14px}.ben .p::before{left:4px;width:6px}.ben .p:last-child{width:20px}.ben .rack::after{display:none}.ben .p.on::after{display:none}
+.cot{max-width:860px}.muc .p{width:17px!important}.muc .p.on::after{display:none}.muc{display:flex;gap:8px;overflow-x:auto;margin-top:22px;padding:5px 5px 7px 0}.muc a{flex:none;display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;background:var(--tu);color:#f1f6f5!important;text-decoration:none;font-weight:600;border-radius:4px;font-size:16px}
+.buoi{padding-top:clamp(30px,4vw,52px)}.buoi>.ngay{color:var(--mo);margin-bottom:4px}.y{font-size:20px;line-height:1.45}
+.ma{position:relative;margin:0 0 18px;background:var(--ma);border-radius:4px}.ma pre{margin:0;padding:16px 16px 18px;overflow-x:auto;font:14.5px/1.55 ui-monospace,Consolas,Menlo,monospace}.ma pre code{all:unset;font:inherit}.ma div{display:flex;justify-content:flex-end;padding:4px 4px 0}.ma button{background:none;color:var(--lk);font-size:15px;padding:4px 12px}.ma div+pre{padding-top:0}
+details{margin:0 0 18px;border:1.5px solid var(--net);border-radius:4px;padding:0 16px}summary{cursor:pointer;font-weight:600;padding:11px 0}details[open]{padding-bottom:4px}
+.lam{background:var(--nhat);margin:26px calc(-1*clamp(0px,2.4vw,28px)) 0;padding:24px clamp(16px,2.4vw,28px) 26px;border-radius:5px}.lam .ma,.lam code{background:var(--nen)}.lam .ma code{background:none}.lam>.nhan{font-weight:600;font-size:17px;margin-bottom:2px}
+.tc{list-style:none;padding:0;margin:0}.tc label{display:flex;gap:12px;padding:9px 0;cursor:pointer}.kt{font-size:16px;color:var(--mo)}.kt b{color:var(--chu)}.xong{font-weight:600;margin:10px 0 0;min-height:1.6em}
+fieldset{border:0;border-top:1px solid var(--net);margin:0;padding:18px 0 14px}legend{font-weight:600;float:left;width:100%;padding:0;margin-bottom:8px}legend+*{clear:both}.lc{display:flex;gap:12px;padding:8px 10px;cursor:pointer;border-radius:4px}.lc.dung{background:var(--nhat);font-weight:600}.lc.sai{color:var(--sai);text-decoration:line-through}.vi{margin:8px 0 0;padding:0 10px}
+.tk{border-top:3px solid var(--chu);margin-top:clamp(40px,6vw,72px)}.kq{font:700 21px/1.3 "Barlow Semi Condensed",sans-serif;margin:14px 0}.hang{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}.nho li{font-size:18px}
+.toi{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:44px;padding-top:20px;border-top:1px solid var(--net)}
+</style>
+<div class="tuan"><aside class="ben"><nav class="rack" id="rack2" aria-label="Chuyển tuần"></nav></aside><article id="noi-dung"></article></div>
+</main>
+
+<main id="v-tim-bai" hidden>
+<style>.kqt{list-style:none;padding:0;max-width:none}.kqt li{border-top:1px solid var(--net);padding:14px 0}.kqt a{font:600 20px/1.3 "Barlow Semi Condensed",sans-serif}.kqt p{margin:4px 0 0}mark{background:var(--vang);color:#17191a}</style>
+<section class="bang"><div class="trong cot"><h1 tabindex="-1">Tìm trong bài học</h1><p><label for="o-tim">Gõ từ khóa, có dấu hay không dấu đều được. Ví dụ: vxlan, module quang, sao luu.</label></p><input type="search" id="o-tim" autocomplete="off"><p id="so-tim" aria-live="polite" style="margin:14px 0"></p><ul class="kqt" id="kq-tim"></ul></div></section>
+</main>
+
+<main id="v-tham-khao" hidden>
+<style>.tl{display:flex;gap:18px;overflow-x:auto;padding:6px 0 12px;margin-bottom:8px}.tl a{flex:none;font-weight:600}.khoi{padding-top:44px}.khoi svg{width:100%;height:auto;display:block}.ve{margin:8px 0 22px}@media(min-width:760px){.ve{display:grid;grid-template-columns:1fr 1fr;gap:40px}}.ve svg text{font:15px Barlow,sans-serif;fill:var(--chu)}.ve svg line{stroke:var(--mo)}.ve rect{fill:var(--nhat);stroke:var(--lk);stroke-width:1.5}.ve .ph{fill:none;stroke:var(--mo)}.ve figcaption{font-size:16px;color:var(--mo)}.ve figure{margin:0 0 20px}.ve h3{margin-bottom:4px}</style>
+<section class="bang"><div class="trong"><h1 tabindex="-1">Tham khảo cho cả khóa</h1>
+<p>Phần này không thuộc riêng tuần nào: so sánh ba hệ thống, công cụ, chứng chỉ, mốc nghiệm thu, độ tin cậy và nguồn.</p>
+<nav class="tl" aria-label="Mục trong trang"><a href="#so-sanh">Ba hệ thống</a><a href="#cong-cu">Công cụ lab</a><a href="#chung-chi">Chứng chỉ</a><a href="#nghiem-thu">Mốc nghiệm thu</a><a href="#tin-cay">Độ tin cậy</a><a href="#nguon">Nguồn</a></nav>
+
+<section class="khoi" id="so-sanh"><h2>Văn phòng chia theo lớp, trung tâm dữ liệu nối mọi leaf với mọi spine</h2>
+<div class="ve"><figure><h3>Văn phòng: ba lớp</h3><svg viewBox="0 0 420 300" role="img" aria-label="Tường lửa nối hai core, hai core nối hai distribution, hai distribution nối ba switch access" id="ve1"></svg><figcaption>Lưu lượng chủ yếu đi dọc, từ người dùng ra Internet. Văn phòng nhỏ gộp core và distribution làm một.</figcaption></figure>
+<figure><h3>Trung tâm dữ liệu: spine-leaf</h3><svg viewBox="0 0 420 300" role="img" aria-label="Ba spine, mỗi spine nối tới cả bốn leaf; leaf nối máy chủ, lưu trữ và tường lửa" id="ve2"></svg><figcaption>Lưu lượng chủ yếu đi ngang, từ máy chủ tới máy chủ. Cần thêm băng thông thì thêm spine.</figcaption></figure></div>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Văn phòng cao cấp</th><th>Trung tâm dữ liệu vừa</th><th>Trung tâm dữ liệu tập đoàn</th></tr></thead><tbody>
+<tr><td>Quy mô</td><td>100–1.500 người dùng</td><td>Khoảng 10–50 tủ rack</td><td>Hàng trăm rack, từ hai địa điểm</td></tr>
+<tr><td>Mô hình</td><td>Hai lớp (gộp core) hoặc ba lớp</td><td>Spine-leaf hai tầng</td><td>Có thêm super-spine, nhiều địa điểm</td></tr>
+<tr><td>Giao thức chính</td><td>VLAN, Rapid PVST+, LACP, VRRP, OSPF</td><td>LACP, OSPF hoặc BGP, VXLAN EVPN</td><td>eBGP, VXLAN EVPN nhiều địa điểm</td></tr>
+<tr><td>Tốc độ</td><td>1–2,5G đến bàn, 10–25G lên core</td><td>10–25G đến máy chủ, 100G lên spine</td><td>25–100G đến máy chủ, 100–800G lên spine</td></tr>
+<tr><td>Dự phòng</td><td>Core kép, hai nhà mạng, UPS</td><td>Hai leaf cho mỗi máy chủ, nguồn và làm mát N+1</td><td>Nhiều địa điểm, kịch bản khôi phục thảm họa</td></tr>
+<tr><td>Đặc thù an ninh</td><td>Người dùng, khách, thiết bị cá nhân, Wi-Fi</td><td>Phân đoạn giữa các hệ thống</td><td>Phân đoạn chi tiết, mã hóa giữa địa điểm, giám sát 24/7</td></tr>
+</tbody></table></div><p>Quy mô và tốc độ là mức thường gặp khi thiết kế, không phải quy định của chuẩn nào. Câu trả lời về module quang Cisco, Dell và HPE nằm ở <a href="#tuan-3-buoi-3">tuần 3, buổi 3</a>. Cách tính băng thông thật của máy chủ ở <a href="#tuan-10-buoi-2">tuần 10, buổi 2</a>. Biện pháp an ninh cho từng môi trường ở <a href="#tuan-25-buoi-3">tuần 25, buổi 3</a>.</p></section>
+
+<section class="khoi" id="cong-cu"><h2>Công cụ lab chạy trên laptop của bạn</h2><p>Máy i7-12700H với 40 GB RAM đủ cho các lab này. Tắt mô hình LLM cục bộ khi chạy lab spine-leaf để dành RAM.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Công cụ</th><th>Dùng cho</th><th>Điều cần biết</th></tr></thead><tbody>
+<tr><td><a href="https://www.netacad.com">Cisco Packet Tracer</a></td><td>VLAN, spanning tree, Wi-Fi có bộ điều khiển (tuần 1–8, 17)</td><td>Miễn phí khi đăng ký Networking Academy</td></tr>
+<tr><td><a href="https://blogs.cisco.com/learning/cisco-modeling-labs-free-get-free-hands-on-practice-in-network-simulation">Cisco Modeling Labs Free</a></td><td>Hệ điều hành Cisco thật: VRRP, AAA, DHCP snooping (tuần 5, 20, 23)</td><td>Tối đa 5 nút cùng lúc, chạy trong máy ảo</td></tr>
+<tr><td><a href="https://containerlab.dev">containerlab</a> với SR Linux và FRRouting</td><td>Hai nhà mạng, spine-leaf, BGP, VXLAN EVPN (tuần 7, 10–15)</td><td>Chạy trong WSL2. SR Linux không giấy phép giới hạn 1.000 gói mỗi giây</td></tr>
+<tr><td>Linux: nftables, FreeRADIUS, WireGuard, Suricata, Zeek, restic</td><td>Tường lửa, xác thực, mã hóa, giám sát, sao lưu (tuần 17–24)</td><td>Mã nguồn mở. Nên có thêm một máy ảo Ubuntu cho netem và MACsec</td></tr>
+<tr><td>Wireshark</td><td>Bắt và đọc gói ở mọi tuần</td><td>Chỉ bắt gói trên mạng của bạn hoặc trong lab</td></tr>
+</tbody></table></div><p>Lab ảo không thay được phần vật lý: module quang, cáp, nguồn, sóng Wi-Fi. Hãy nhờ đàn anh cho xem một phòng thiết bị thật ở tuần 3 hoặc tuần 9.</p></section>
+
+<section class="khoi" id="chung-chi"><h2>Chọn một chứng chỉ: CCNA cho hạ tầng, Security+ cho SOC</h2>
+<h3>CCNA 200-301 bản 2.0</h3><p>Bản 2.0 bắt đầu ngày 03/02/2027, bản 1.1 thi được đến hết 02/02/2027. Thời điểm hợp lý để thi là tháng 7/2027, sau hai đến ba tuần luyện đề.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Miền kiến thức</th><th>Tỷ trọng</th><th>Tuần đã phủ</th><th>Cần học thêm</th></tr></thead><tbody>
+<tr><td>Hạ tầng và kết nối</td><td>25%</td><td>1, 3, 5, 16</td><td>Sửa lỗi mạng trên Windows, macOS, Linux; máy ảo và container</td></tr>
+<tr><td>Switching và truy cập mạng</td><td>25%</td><td>2, 4, 8</td><td>Cấu hình cổng PoE, CDP và LLDP</td></tr>
+<tr><td>Định tuyến IP</td><td>20%</td><td>5, 6</td><td>Tuyến tĩnh IPv6</td></tr>
+<tr><td>Dịch vụ và bảo mật</td><td>20%</td><td>7, 19, 20, 21, 23</td><td>SFTP và SCP, lỗi bản ghi DNS</td></tr>
+<tr><td>AI và vận hành mạng</td><td>10%</td><td>8, 15</td><td>AI agent trong vận hành mạng</td></tr>
+</tbody></table></div><p>Tỷ trọng lấy từ <a href="https://computingforgeeks.com/ccna-exam-topics/">bản tóm tắt của ComputingForGeeks</a>, chưa phải tài liệu của Cisco. Tải mục tiêu chính thức trên trang Cisco trước khi đăng ký thi.</p>
+<h3>Security+ SY0-801</h3><p>Bản SY0-701 tiếng Anh <a href="https://www.acilearning.com/blog/security-plus-sy0-801-whats-changing-and-when/">ngừng thi ngày 11/06/2027</a>, trước khi khóa học kết thúc, nên hãy học theo SY0-801. Phần 4 phủ phần lớn kiến trúc và vận hành bảo mật. Còn thiếu mối đe dọa và lỗ hổng (24%) cùng quản trị chương trình bảo mật (14%), cần thêm khoảng bốn đến sáu tuần.</p></section>
+
+<section class="khoi" id="nghiem-thu"><h2>Tám mốc chứng minh bạn làm được</h2><p>Mỗi mốc cần bằng chứng lưu trong kho Git: cấu hình, ảnh chụp, tệp bắt gói hoặc bảng đo.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Tuần</th><th>Bằng chứng</th></tr></thead><tbody>
+<tr><td><a href="#tuan-3-tong-ket">Tuần 3</a></td><td>Chọn đúng module cho hai đầu của một đường quang bất kỳ giữa Cisco, Dell và HPE, giải thích bằng datasheet.</td></tr>
+<tr><td><a href="#tuan-8-tong-ket">Tuần 8</a></td><td>Tắt lần lượt từng core, từng đường lên và từng nhà mạng, máy nhân viên vẫn ra được Internet.</td></tr>
+<tr><td><a href="#tuan-13-tong-ket">Tuần 13</a></td><td>Hai máy cùng VRF ở hai leaf liên lạc được, hai máy khác VRF thì không.</td></tr>
+<tr><td><a href="#tuan-15-tong-ket">Tuần 15</a></td><td>Xóa cấu hình một leaf rồi dựng lại hoàn toàn bằng Ansible.</td></tr>
+<tr><td><a href="#tuan-18-tong-ket">Tuần 18</a></td><td>Ngắt đường cáp, lưu lượng chuyển sang đường vệ tinh giả lập, có số đo thời gian gián đoạn.</td></tr>
+<tr><td><a href="#tuan-22-tong-ket">Tuần 22</a></td><td>Khôi phục máy chủ từ bản sao lưu trong thời gian RTO đã đặt.</td></tr>
+<tr><td><a href="#tuan-23-tong-ket">Tuần 23</a></td><td>Ba kiểu tấn công lớp 2 trong lab thành công khi chưa bật bảo vệ và thất bại sau khi bật.</td></tr>
+<tr><td><a href="#tuan-26-tong-ket">Tuần 26</a></td><td>Với mỗi thiết kế: vì sao chọn mô hình đó, hỏng đâu mất gì, dữ liệu được bảo vệ bằng cách nào.</td></tr>
+</tbody></table></div></section>
+
+<section class="khoi" id="tin-cay"><h2>Điều gì chắc chắn, điều gì cần tự kiểm tra</h2>
+<p>Trong bài học, mục <b>Kiểm chứng</b> cho biết lệnh nào Claude đã chạy thử ngày 25/12/2026, lệnh nào chỉ lấy theo tài liệu. Các số đo đó đến từ mạng ảo trên một máy Linux, dùng để so sánh các cách làm với nhau, không đại diện cho thiết bị thật.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Nội dung</th><th>Mức tin cậy</th><th>Lý do</th></tr></thead><tbody>
+<tr><td>Hai đầu cùng chuẩn quang thì khác hãng vẫn nối được; phần mềm trung gian không tăng băng thông</td><td>Cao</td><td>Theo nguyên lý chuẩn IEEE 802.3 và datasheet</td></tr>
+<tr><td>Một module Dell hoặc HPE cụ thể chạy trong một switch Cisco cụ thể</td><td>Thấp</td><td>Tùy mã module, dòng switch và phiên bản hệ điều hành</td></tr>
+<tr><td>Mô hình văn phòng và spine-leaf</td><td>Cao</td><td>Có trong hướng dẫn thiết kế của các hãng</td></tr>
+<tr><td>Lệnh FRRouting, nftables, OpenSSL, FreeRADIUS, restic, Suricata, Ansible</td><td>Cao</td><td>Đã chạy thử, trừ những bước ghi rõ là chưa</td></tr>
+<tr><td>Lệnh Cisco IOS, SR Linux, MACsec, netem, Zeek</td><td>Trung bình</td><td>Theo tài liệu, chưa chạy thử; cú pháp có thể khác theo phiên bản</td></tr>
+<tr><td>Ngày chuyển phiên bản CCNA và Security+</td><td>Cao</td><td>Nhiều nguồn độc lập ghi cùng ngày</td></tr>
+<tr><td>Quy định Việt Nam</td><td>Trung bình</td><td>Số hiệu và ngày hiệu lực đã đối chiếu; ngưỡng cấp độ và yêu cầu kỹ thuật lấy từ bản tóm lược cộng đồng, phải đọc văn bản gốc</td></tr>
+<tr><td>Số giờ học, RAM cho lab nhiều nút, số access point mỗi tầng</td><td>Trung bình</td><td>Ước tính, chưa đo trên máy của bạn</td></tr>
+</tbody></table></div></section>
+
+<section class="khoi" id="nguon"><h2>Tài liệu chính</h2><ul>
+<li>Cisco, <a href="https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Campus/cisco-campus-lan-wlan-design-guide.html">Campus LAN and Wireless LAN Solution Design Guide</a>, 2020. Chưa có Wi-Fi 7.</li>
+<li>Cisco, <a href="https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/cisco-vxlan-bgp-evpn-design-and-implementation-guide.html">VXLAN BGP EVPN Design and Implementation Guide</a>, 2025.</li>
+<li>Cisco, <a href="https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/white-paper-c11-743245.html">Massively Scalable Data Center Network Fabric</a>.</li>
+<li>NVIDIA, <a href="https://docs.nvidia.com/networking-ethernet-software/guides/EVPN-Network-Reference/Introduction">EVPN Network Reference</a>.</li>
+<li>HPE Aruba Networking, <a href="https://arubanetworking.hpe.com/techdocs/VSG/docs/040-dc-design/esp-dc-design-020-network-design/">Data Center Network Design</a>.</li>
+<li>Nokia, <a href="https://learn.srlinux.dev/tutorials/l2evpn/intro/">L2 EVPN with SR Linux</a>.</li>
+<li>TechTarget, <a href="https://techtarget.com/searchdatacenter/definition/Uptime-data-center-tier-standards">Uptime data center tier standards</a>.</li>
+<li>NIST, <a href="https://csrc.nist.gov/pubs/sp/800/207/final">SP 800-207 Zero Trust Architecture</a>, 2020.</li>
+<li>Báo An toàn thông tin, <a href="https://antoanthongtin.vn/tin/luat-an-ninh-mang-chinh-thuc-co-hieu-luc">Luật An ninh mạng chính thức có hiệu lực</a>, 2026.</li>
+<li>Bản chương trình gốc của trang này: <a href="https://claude.ai/artifact/1dJRT5T3gNmqndPFtcQrkz">Chương trình học mạng doanh nghiệp, trung tâm dữ liệu và an ninh mạng</a>.</li>
+</ul></section>
+</div></section>
+</main>
+
+<style>.chan{background:var(--tu);color:#d5e0de;font-size:16px}.chan p{margin:0 0 8px}</style>
+<footer class="bang chan"><div class="trong"><p>Mọi bài giả lập tấn công chỉ chạy trong lab máy ảo của bạn, không nối ra mạng nhà, mạng trường hay mạng công ty.</p><p id="luu" aria-live="polite">Tiến độ được lưu trong trình duyệt này.</p></div></footer>
+<script src="bai-hoc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
